@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "BankingWithFilters/1.0.0": {
+        "runtime": {
+          "BankingWithFilters.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BankingWithFilters/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
